@@ -1,16 +1,15 @@
 class Solution {
     int[] x = {-1,1,0,0};
     int[] y = {0,0,-1,1};
-
     public int numIslands(char[][] grid) {
-        int m = grid.length;
-        int n = grid[0].length;
-        int res =0;
-        boolean[][] vis = new boolean[m][n];
-        for(int i=0;i<m;i++){
-            for(int j=0;j<n;j++){
-                if(grid[i][j]=='1' && vis[i][j]==false){
-                    dfs(grid,m,n,i,j,vis);
+        int n = grid.length;
+        int m = grid[0].length;
+        boolean[][] visited = new boolean[n][m];
+        int res = 0;
+        for(int i=0;i<n;i++){
+            for(int j=0;j<m;j++){
+                if(visited[i][j]==false && grid[i][j]=='1'){
+                    backtrack(grid,i,j,n,m,visited);
                     res++;
                 }
             }
@@ -18,19 +17,19 @@ class Solution {
         return res;
     }
 
-    public boolean valid(int i, int j, int m, int n) {
-        return i >= 0 && i < m && j >= 0 && j < n;
+    public boolean valid(int i, int j, int n, int m){
+        return i<n && i>=0 && j>=0 && j<m;
     }
 
-    public void dfs(char[][] grid, int m, int n, int i, int j, boolean[][] vis){
-        vis[i][j]=true;
+    public void backtrack(char[][] grid,int i, int j, int n, int m, boolean[][] visited){
+        visited[i][j]=true;
 
-        for(int k=0; k<4; k++){
+        for(int k=0;k<4;k++){
             int row = i + x[k];
             int col = j + y[k];
 
-            if(valid(row,col,m,n) && grid[row][col]=='1' && vis[row][col]==false){
-                dfs(grid,m,n,row,col,vis);
+            if(valid(row,col,n,m)  && visited[row][col]==false && grid[row][col]=='1'){
+                backtrack(grid, row, col, n, m, visited);
             }
         }
     }
