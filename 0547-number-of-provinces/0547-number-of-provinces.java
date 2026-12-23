@@ -1,27 +1,25 @@
 class Solution {
-    int[] x = {-1,1,0,0};
-    int[] y = {0,0,-1,1};
     public int findCircleNum(int[][] isConnected) {
         int n = isConnected.length;
-        boolean[] vis = new boolean[n];
+        boolean[] visited = new boolean[n];
         int res = 0;
 
-        for(int i = 0; i < n; i++){
-            if(!vis[i]){
-                dfs(isConnected, n, i, vis);
+        for(int i=0;i<n;i++){
+            if(!visited[i]){
+                traversal(isConnected, n, i, visited);
                 res++;
             }
         }
         return res;
     }
 
-    public void dfs(int[][] arr, int n, int i, boolean[] vis){
-    vis[i] = true;
+    public void traversal(int[][] arr,int n, int node,boolean[] visited){
+        visited[node] = true;
 
-    for(int j = 0; j < n; j++){
-        if(arr[i][j] == 1 && !vis[j]){
-            dfs(arr, n, j, vis);
+        for(int k=0;k<n;k++){
+            if(arr[node][k]==1 && visited[k]==false){
+                traversal(arr,n,k,visited);
+            }
         }
     }
-}
 }
