@@ -1,10 +1,10 @@
 class Solution {
     int[] x = {-1,1,0,0};
     int[] y = {0,0,-1,1};
+
     public void solve(char[][] board) {
         int n = board.length;
         int m = board[0].length;
-
         for(int j = 0;j<m;j++){
             if(board[0][j]=='O'){
                 dfs(board, n, m, 0, j);
@@ -37,20 +37,19 @@ class Solution {
         }
     }
 
-    public boolean valid(int i, int j, int n, int m){
+    public boolean valid(int i,int j, int n, int m){
         return i<n && i>=0 && j<m && j>=0;
     }
 
-    public void dfs(char[][] board, int n, int m, int i, int j){
+    public void dfs(char[][] board ,int n, int m, int i,int j){
         board[i][j]='#';
 
-        for(int k=0; k<4; k++){
+        for(int k=0;k<4;k++){
             int row = i + x[k];
             int col = j + y[k];
-
-            if(valid(row,col,n,m) && board[row][col]=='O'){
-                dfs(board, n, m, row, col);
+            if(valid(row,col,n,m)  && board[row][col]=='O'){
+                dfs(board, n,m, row, col);
             }
-        }
+        }        
     }
 }
