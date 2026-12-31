@@ -176,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0630-course-schedule-iii](https://github.com/ayushchauhan180012/Data_Structure_and_Algorithms_practice/tree/master/0630-course-schedule-iii) |
 | [0658-find-k-closest-elements](https://github.com/ayushchauhan180012/Data_Structure_and_Algorithms_practice/tree/master/0658-find-k-closest-elements) |
 | [0692-top-k-frequent-words](https://github.com/ayushchauhan180012/Data_Structure_and_Algorithms_practice/tree/master/0692-top-k-frequent-words) |
+| [0743-network-delay-time](https://github.com/ayushchauhan180012/Data_Structure_and_Algorithms_practice/tree/master/0743-network-delay-time) |
 | [0871-minimum-number-of-refueling-stops](https://github.com/ayushchauhan180012/Data_Structure_and_Algorithms_practice/tree/master/0871-minimum-number-of-refueling-stops) |
 | [0973-k-closest-points-to-origin](https://github.com/ayushchauhan180012/Data_Structure_and_Algorithms_practice/tree/master/0973-k-closest-points-to-origin) |
 ## Math
@@ -297,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/ayushchauhan180012/Data_Structure_and_Algorithms_practice/tree/master/0547-number-of-provinces) |
 | [0572-subtree-of-another-tree](https://github.com/ayushchauhan180012/Data_Structure_and_Algorithms_practice/tree/master/0572-subtree-of-another-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/ayushchauhan180012/Data_Structure_and_Algorithms_practice/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0743-network-delay-time](https://github.com/ayushchauhan180012/Data_Structure_and_Algorithms_practice/tree/master/0743-network-delay-time) |
 | [0951-flip-equivalent-binary-trees](https://github.com/ayushchauhan180012/Data_Structure_and_Algorithms_practice/tree/master/0951-flip-equivalent-binary-trees) |
 ## Binary Tree
 |  |
@@ -338,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/ayushchauhan180012/Data_Structure_and_Algorithms_practice/tree/master/0226-invert-binary-tree) |
 | [0547-number-of-provinces](https://github.com/ayushchauhan180012/Data_Structure_and_Algorithms_practice/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/ayushchauhan180012/Data_Structure_and_Algorithms_practice/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0743-network-delay-time](https://github.com/ayushchauhan180012/Data_Structure_and_Algorithms_practice/tree/master/0743-network-delay-time) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/ayushchauhan180012/Data_Structure_and_Algorithms_practice/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/ayushchauhan180012/Data_Structure_and_Algorithms_practice/tree/master/0994-rotting-oranges) |
 ## String Matching
@@ -379,4 +382,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/ayushchauhan180012/Data_Structure_and_Algorithms_practice/tree/master/0547-number-of-provinces) |
+| [0743-network-delay-time](https://github.com/ayushchauhan180012/Data_Structure_and_Algorithms_practice/tree/master/0743-network-delay-time) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/ayushchauhan180012/Data_Structure_and_Algorithms_practice/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/ayushchauhan180012/Data_Structure_and_Algorithms_practice/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
